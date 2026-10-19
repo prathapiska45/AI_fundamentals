@@ -4,15 +4,13 @@ import os
 from tools import TOOLS, function_name_to_function_map
 import json
 
-load_dotenv() #by default looks for .env file 
-
 client = OpenAI(
      base_url=os.getenv("BASE_URL"), #ollama server
      api_key=os.getenv("API_KEY")
 )
 
 messages=[]
-MAX_STEPS=5
+MAX_STEPS=4
 
 messages.append(
      {
