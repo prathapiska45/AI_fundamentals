@@ -42,6 +42,7 @@ TOOLS=[
                                         "description" : "city to get weather for.",
                                   }
                            },
+                           "required" : ["city"]
                    },
             },
       },
