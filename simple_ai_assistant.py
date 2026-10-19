@@ -87,7 +87,7 @@ while True:
             }
     )
 
-    print("assistant:" + msg.content)
+    print("assistant:" + (msg.content or ""))
 
 #response from the llm model :qwen3:4b
 
